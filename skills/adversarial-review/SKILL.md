@@ -1,6 +1,6 @@
 ---
 name: adversarial-review
-description: Perform a code audit or disprove specific findings against production callers and contracts. Skip review status questions.
+description: Audit code or assess specific findings against production callers and contracts. Skip review status questions.
 ---
 
 # Adversarial review
@@ -14,6 +14,8 @@ downstream handling across components. Test the claimed consequence. A bug
 in the same line can have a different cause or even the opposite effect.
 
 Try to disprove each claim against code, contracts or a focused experiment.
+For each material finding, establish the failure, refute it with evidence
+or state what remains unresolved. A proposed fix needs its own justification.
 When independent review is called for, give a fresh reviewer the original
 evidence, scope and disputed assumptions. Ask for specific counterexamples
 that could change the judgment. Label self-checks honestly. Reconcile

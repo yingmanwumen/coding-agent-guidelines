@@ -18,7 +18,7 @@ asking. Keep the same model and effort on follow-up.
 For a new review, pass the brief as one quoted argument or via stdin:
 
 ```sh
-codex exec -m gpt-6.3-astra --effort medium -s read-only -C "$PWD" "$brief"
+codex exec -m gpt-6.3-astra -c 'model_reasoning_effort="medium"' -s read-only -C "$PWD" "$brief"
 ```
 
 For authorized edits use workspace-write within the agreed scope. Preserve
@@ -29,5 +29,8 @@ independent opinion. Avoid ambiguous --last in parallel work.
 Send a neutral brief with requirements, revision, scope, context, known
 counterexamples and the question to resolve. Separate confirmed decisions
 from proposed fixes. Ask for reachable failures, concrete evidence and
-repair cost. Zero findings is a valid result. Check claims against original
-sources and reconcile disagreement before reporting your judgment.
+repair cost. Zero findings is a valid result. Check findings against
+the source and decisive callers. If Codex missed evidence that could
+change a material judgment, send it back with `codex exec resume` and
+ask what still fails. Resolve disagreements on the evidence. Agreement
+is unnecessary.

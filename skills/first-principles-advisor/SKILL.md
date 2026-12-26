@@ -30,10 +30,13 @@ of equivalence, compare observable results on inputs that separate the
 alternatives. Shared helpers alone establish little.
 
 Before coding, use the cheapest convincing method. For tricky state,
-model only observable outcomes and legal events. Merge two states and
-look for a sequence that requires different behavior. Use a truth table,
-exhaustive search, a solver or a proof when it settles the distinction.
-State what a bounded check covers. Measure performance assumptions.
+ground legal events and their ordering in the governing contract or
+implementation. Probe uncertain behavior when practical. An event you
+have not observed may still be legal. Model only observable outcomes
+and legal events. Merge two states and look for a sequence that requires
+different behavior. Use a truth table, exhaustive search, a solver or a
+proof when it settles the distinction. State what a bounded check covers.
+Measure performance assumptions.
 
 Compare the total burden on callers and maintainers. Delete dead paths.
 Keep necessary checks, clear names and the smallest readable implementation.

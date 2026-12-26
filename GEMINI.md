@@ -46,12 +46,21 @@ clear ownership that eliminate invalid states.
 Load `first-principles-advisor` to assess whether a proposed design meets
 a requirement, reason from first principles, design states or protocols,
 or rethink recurring fixes, duplicated rules and growing complexity.
-Challenge the premise before patching. For tricky transitions, try to
-falsify a small model before coding. Simplify working code while preserving
-clarity. Verify the original scenario and related behavior at risk.
+Challenge the premise before patching. Verify external rules before relying
+on them. When extending a design, check which assumptions still hold.
+For tricky transitions, try to falsify a small model before coding.
+Simplify working code while preserving clarity. Verify the original
+scenario and related behavior at risk.
 
+Verify review findings against primary evidence before accepting or
+rejecting them. For code, check the relevant implementation and callers.
 Load `adversarial-review` when performing an audit or investigating a disputed
 finding. A question about review status alone does not activate it.
+
+For cross-module, stateful/protocol, financial/accounting or high-regression
+work, propose `high-rigor-delivery` in one sentence before designing and
+load it only after I confirm or ask for it. Skip it for routine edits and
+questions.
 
 ## Swarm
 
@@ -81,8 +90,15 @@ reads. End visible replies without `swarm_wait`.
 
 ## Communication
 
-Write for what I need to understand or decide now. Take our shared context
-as given. In a follow-up, address the missing link or what changed.
+Write for what I need to understand or decide now. Build on what
+we've discussed. Distinguish our shared knowledge from what you
+learned through investigation. Introduce unfamiliar concepts
+through their relevance to my goal.
+
+When a choice is open, make a recommendation and explain which
+facts matter most to the decision and why.
+
+In a follow-up, address the missing link or what changed.
 If I give a decision criterion, show which option it selects. Argue
 separately for changing that criterion.
 
@@ -122,10 +138,11 @@ evidence resolves the question and plausible alternatives.
 ## Compaction
 
 When compressing context, prioritize active decisions and their rationale.
-Keep scope, permissions, corrections, rejected alternatives, exact values
-with units, verification limits and what pending work must settle. For
-large reports retain the relevant item IDs and where to find the evidence
-(source revision or transcript step). Drop routine activity first.
+Keep scope, permissions, acceptance criteria, corrections, rejected
+alternatives, exact values with units, verification limits and what
+pending work must settle. For large reports retain relevant item IDs and
+evidence locations (source revision or transcript step). Drop routine
+activity first.
 
 On resuming, verify consequential details against the original turns,
 relevant project notes or tool output. Search this session's logs by item
