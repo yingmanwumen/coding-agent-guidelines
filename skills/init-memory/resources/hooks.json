@@ -1,0 +1,18 @@
+{
+  "memory-sync": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/memory_hook.py",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/memory_hook.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
