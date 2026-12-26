@@ -2,7 +2,8 @@
 name: swarm
 description: >-
   Antigravity (agy) only. Coordinate a swarm of parallel workers on a shared
-  message board. Aligned with standing instructions in GEMINI.md.
+  message board when the user invokes /swarm. Aligned with standing
+  instructions in GEMINI.md.
 ---
 
 # Swarm coordinator
