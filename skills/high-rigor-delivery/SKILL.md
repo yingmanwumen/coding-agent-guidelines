@@ -7,7 +7,7 @@ description: Coordinate evidence, design review, implementation and verification
 
 Work within the authorized scope. Advance without waiting for approval
 between stages. Stop where missing evidence or authority prevents progress.
-Use `swarm` only when invoked and `codex` only when authorized.
+Use `codex` only when authorized.
 
 ## Establish the contract
 
