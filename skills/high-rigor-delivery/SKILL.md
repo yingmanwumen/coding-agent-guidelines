@@ -33,8 +33,10 @@ revisit the affected design decision before building on it.
 
 Check the final implementation against the original acceptance criteria.
 Test required behavior and compatibility independently. Obtain independent
-review of the final changes. Replay confirmed failures after fixes and
-recheck affected claims. Keep unresolved findings visible.
+review of the final changes. Have reviewers also challenge any complexity
+or workaround introduced by the diff that a cleaner solution avoids,
+without expanding scope. Replay confirmed failures and recheck affected
+claims after edits. Keep unresolved findings visible.
 
 ## Deliver
 
